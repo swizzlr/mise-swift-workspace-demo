@@ -1,0 +1,5 @@
+monorepo_root = true
+
+[monorepo]
+config_roots = ["FooApp", "FooApp/*", "BarApp", "BarApp/*", "SharedPackages/*"]
+swift_roots = ["FooApp", "BarApp"]

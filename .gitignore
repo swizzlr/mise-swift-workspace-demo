@@ -1,0 +1,24 @@
+# Swift Package Manager
+.build/
+*.xcodeproj/
+.swiftpm/
+Package.resolved
+
+# Xcode
+*.pbxproj
+*.xcworkspace/
+Build/
+DerivedData/
+
+# IDE
+.vscode/
+*.swiftpm
+
+# Test
+.xcodeproj/
+xcov.json
+
+# OS
+.DS_Store
+.AppleDouble
+.LSOverride
