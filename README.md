@@ -7,13 +7,15 @@ without Xcode projects, signing, simulators, or remote dependencies.
 
 Each of the **9 packages** contains one public type and one XCTest test.
 
-This is a demo for a proposed mise feature, not a feature available in released
-mise. The companion implementation is prepared on
-[`swizzlr/mise`, branch `feat/swift-workspace-provider`](https://github.com/swizzlr/mise/tree/feat/swift-workspace-provider).
-Build that branch using mise's
-[contribution guide](https://mise.jdx.dev/contributing.html), with Swift 6.0 or newer
-on `PATH` to run this demo. Keep the mise and demo checkouts as siblings, or set
-`MISE_BIN` to the built binary explicitly.
+This is a demo for a proposed mise feature. The mise graph and affected-task
+examples below require a build containing the Swift workspace provider PoC,
+which is not published yet. You can try either app directly with Swift 6.0 or
+newer on `PATH`, without the PoC:
+
+```sh
+swift test --package-path FooApp
+swift test --package-path BarApp
+```
 
 ## Layout
 
